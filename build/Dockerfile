@@ -9,8 +9,8 @@
 # with `docker buildx imagetools inspect node:<tag>` (the "Digest:" line).
 # Node 22.23.4 (security release of 2026-10-20), checked 2026-11-04. AVADO-DNP-Care
 # and AVADO-DNP-Rocketpool still pin 22.23.2 until their own bump.
-ARG NODE_IMAGE=node:22.23.5-bookworm@sha256:e13726ca604184d7a91fcacab1fc09eefd642dc28e79ac34e85540dd93b78cfb
-ARG NODE_SLIM_IMAGE=node:22.23.5-bookworm-slim@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+ARG NODE_IMAGE=node:22.24.0-bookworm@sha256:a9d1a8d55c021ed343f07bf360b214da01a663c00e1ea1ab925e64b296611a31
+ARG NODE_SLIM_IMAGE=node:22.24.0-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
 
 ########## Service: install, type-check, test, build
 FROM --platform=linux/amd64 ${NODE_IMAGE} AS service
